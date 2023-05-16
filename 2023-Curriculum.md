@@ -6,14 +6,27 @@
    - Machine and human readable
    - Reference
 
+* Relational model
+   - Justification
+   - Everything is in a table
+   - Keys
+
 * Dictionary definition languages
    - DDLm
    - DDL2 (not covered here)
    - DDL1
 
 ## Creating a definition
+  * Main pieces of information
+     - `_description.text`
+     - `category_id`, `object_id`
+     - `_definition.id`
+  * Optional information
 
 ## Creating a dictionary
+  * Why?
+  * Overall structure
+  * Identifying categories
 
 ## Using Github
   * Basic navigation
@@ -33,12 +46,13 @@
 ## Using Github: some simple workflows
   * Live demonstrate a PR on our practical example
 
-## Practical example: a conference dictionary
+## Practical example: a conference microsymposium dictionary
   * Collect datanames that we would like
-     - Include observational, e.g. actual number of delegates, abstracts
-     - Include derived, e.g. number of abstracts/delegate
-  * Decide on the extent of a single data block (one conference)
+     - Include observational, e.g. actual number of speakers, abstracts, present for each talk
+     - Include derived, e.g. total number of distinct attendees
+  * Decide on the extent of a single data block (one microsymposium)
   * Make more computer-friendly
-     - The EXAFS gas1, gas2 example but with ? meeting room combinations
+     - The EXAFS gas1, gas2 example but with ?
   * Arrange data names into categories
   * Write some definitions
+  * Show how to build into a full conference dictionary
